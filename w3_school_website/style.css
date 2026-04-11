@@ -1,0 +1,160 @@
+* {
+    margin: 0;
+    padding: 0;
+    border: border-box;
+    font-family: "Source Sans Pro", sans-serif;
+}
+.w3schools_logo{
+    padding-left: 18px;   
+    align-items: center;
+    cursor: pointer; 
+}
+.w3schools_logo img{
+    height: 36px;
+    width: 40px;
+}
+.navbar{ 
+    display: flex;
+    flex-direction: row;
+    height: 56px;
+    font-size: 15px;
+    background-color: #FFFFFF; 
+    color: #000000;
+    cursor: pointer;
+}   
+.navbar-left{
+    display: flex;
+    align-items: center;
+    text-align: left;
+    flex-wrap: wrap;
+}
+.nav-item-left-01{
+    display: flex;
+    align-items: center;
+    padding-left: 32px;
+}
+.nav-item-left-02{
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+.navbar-left a{
+    text-decoration: none;
+    color: #000000;
+}
+.search-icon{
+    position: relative;
+    width: 250px;
+}
+.search-icon input{
+    width: 50%;
+    padding: 10px 35px 10px 10px;
+    border: 1px solid #ccc;
+    border-radius: 20px;
+    font-style: italic;
+    outline: none;  
+}
+.search-icon > input:hover{
+    background-color: #f1f1f1;
+    color: #000000;
+    border: 3px solid #04AA6D;
+}
+.navbar-right {
+    display: flex;
+    align-items: center;
+    text-align: right;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 28px;
+}
+.navbar-right a{
+    text-decoration: none;
+    color: #000000;
+}
+.btn{
+    border: none;
+    padding: 12px 16px;
+    border-radius: 8px;
+    box-shadow: #959595 0px 1px 5px;
+    cursor: pointer;
+}
+.btn-green{
+    color:white;
+    background-color: #04AA6D;
+}
+.btn-green:hover{
+    background-color: #006e46;
+    box-shadow: #dad8d8 0px 1px 5px;
+}
+.horizental-navbar{
+    height: 30px;
+    background-color: #282A35;
+    font-weight: 400;
+    font-size: 15px;
+    color: #f1f1f1;
+    padding: 0px 4px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.horizental-navbar a {
+    text-decoration: none;
+    color: #FFFFFF;
+}
+.horizental-navbar :hover {
+    background-color: #000000;
+    color: #FFFFFF;
+    padding: 6px;
+}
+.bottom {
+    font-family:"Source Sans Pro", sans-serif;
+    background-color: #282A35;
+    height: 473px;
+    text-align: center;
+    align-items: center;
+}
+.bottom-item {
+    padding-top: 120px;
+    padding-bottom: 20px;
+    color: #f1f1f1;
+    font-size: 70px;
+    font-weight: 700;
+    align-items: center;
+}
+
+
+.bottom-item-para {
+    padding-bottom: 20px;
+    color: #FFF4A3;
+    font-size: 23px;
+    font-weight: 600;
+}
+
+.bottom-item-input {
+    padding: 20px 350px;
+    width: 500px;
+}
+
+.text-input{
+    border:none;
+    padding: 16px 50px 11px 15px;
+    width: 500px;
+    border-radius: 28px;
+    font-size: 17px;
+    font-weight: 400;
+    box-shadow: #979797 0px 1px 5px;
+}
+
+.bottom-item-line {
+    padding-top: 20px;
+    font-size: 25px;
+    font-weight: 600;
+    color: #f1f1f1;
+    text-decoration: underline;
+    cursor: pointer; 
+}
+
+.bottom-item-line > p:hover {
+    color:  #FFF4A3;
+    text-decoration: underline;
+}
