@@ -1,0 +1,64 @@
+@media screen and (max-width: 768px) {
+
+    /* Main Navbar */
+
+    .navbar {
+        height: 56px;
+        min-height: 56px;
+        padding: 0px 10px;
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: flex-start;
+        overflow-x: auto;
+        gap: 15px;
+    }
+
+    .navbar a {
+        white-space: nowrap;
+        font-size: 14px;
+    }
+
+    .navbar .btn {
+        white-space: nowrap;
+    }
+
+
+    /* Horizontal Navbar */
+
+    .horizental-navbar {
+        height: 56px;
+        min-height: 56px;
+        padding: 0px 10px;
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: flex-start;
+        overflow-x: auto;
+        gap: 15px;
+    }
+
+    .horizental-navbar a {
+        white-space: nowrap;
+        font-size: 14px;
+    }
+
+    .bottom-item {
+        font-size: 38px;
+    }
+
+    .bottom-item-para {
+        font-size: 20px;
+    }
+
+    .text-input {
+        width: 100%;
+        max-width: 150px;
+        padding: 10px 20px 10px 20px;
+    }
+
+    .bottom-item-line {
+        font-size: 20px;
+    }
+
+}

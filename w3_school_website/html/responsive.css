@@ -1,0 +1,87 @@
+
+@media screen and (max-width: 768px) {
+
+    /* Main Navbar */
+
+    .navbar {
+        height: 56px;
+        min-height: 56px;
+        padding: 0px 10px;
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: flex-start;
+        overflow-x: auto;
+        gap: 15px;
+    }
+
+    .navbar a {
+        white-space: nowrap;
+        font-size: 14px;
+    }
+
+    .navbar .btn {
+        white-space: nowrap;
+    }
+
+    /* Horizontal Navbar */
+
+    .horizental-navbar {
+        height: 56px;
+        min-height: 56px;
+        padding: 0px 10px;
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: flex-start;
+        overflow-x: auto;
+        gap: 15px;
+    }
+
+    .horizental-navbar a {
+        white-space: nowrap;
+        font-size: 14px;
+    }
+
+    .hamburger-btn {
+        display: block;
+        flex-shrink: 0;
+        margin-left: 10px;
+        position: sticky;
+        left: 0;
+        padding: 12px 16px;
+        border: none;
+        background-color: #282a35;
+        color: white;
+        font-size: 20px;
+        cursor: pointer;
+        z-index: 1001;
+    }
+
+
+    /* Sidebar */
+
+    .sidebar {
+        position: fixed;
+        top: 1;
+        left: -250px;
+        width: 190px;
+        height: 100vh;
+        overflow-y: auto;
+        z-index: 1000;
+        transition: left 0.3s ease;
+        padding-top: 22px;
+        box-shadow: 2px 0 8px rgba(0, 0, 0, 0.15);
+    }
+
+    .sidebar.active {
+        left: 0;
+    }
+
+    .inner-cotanier {
+        padding-top: 22px;
+        padding-left: 14px;
+        padding-right: 14px;
+    }
+
+}
